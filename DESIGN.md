@@ -160,7 +160,7 @@ If I had more time, I would:
 
 2. Add **Redis-based distributed rate limiter**
 
-    * Use atomic operations (INCR + EXPIRE or Lua scripts)
+    * Use atomic operations (INCR + EXPIRE)
 
 3. Add **metrics**
 
@@ -185,4 +185,4 @@ This implementation focuses on:
 * Thread-safe per-key rate limiting
 * Demonstrating tradeoffs between different algorithms
 
-While not production-ready, it provides a strong foundation that can be extended to a distributed and observable system.
+
