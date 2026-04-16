@@ -1,7 +1,10 @@
 package com.assignment.RateLimiterApplication.limiter;
 
+import org.springframework.stereotype.Component;
+
 import java.util.concurrent.ConcurrentHashMap;
 
+@Component
 public class TokenBucketRateLimiter implements RateLimiter{
 
     private final int capacity = 10;

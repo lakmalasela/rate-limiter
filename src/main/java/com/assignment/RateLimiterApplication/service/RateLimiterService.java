@@ -2,7 +2,9 @@ package com.assignment.RateLimiterApplication.service;
 
 import com.assignment.RateLimiterApplication.limiter.RateLimiter;
 import com.assignment.RateLimiterApplication.limiter.TokenBucketRateLimiter;
+import org.springframework.stereotype.Service;
 
+@Service
 public class RateLimiterService {
 
     private final RateLimiter rateLimiter;
