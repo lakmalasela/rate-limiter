@@ -9,7 +9,7 @@ public class FixedWindowRateLimiter implements RateLimiter{
     private final int maxRequest = 5;
 
     private static class Window{
-        long startTiime;
+        long startTime;
         AtomicInteger count =  new AtomicInteger(0);
 
     }
@@ -25,7 +25,6 @@ public class FixedWindowRateLimiter implements RateLimiter{
             w.startTime = now;
             return w;
         });
-        return false;
 
 
         synchronized (window) {
@@ -34,7 +33,7 @@ public class FixedWindowRateLimiter implements RateLimiter{
                 window.count.set(0);
             }
 
-            if (window.count.get() < maxRequests) {
+            if (window.count.get() < maxRequest) {
                 window.count.incrementAndGet();
                 return true;
             }
